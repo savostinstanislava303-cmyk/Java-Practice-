@@ -54,7 +54,6 @@ public class practice71 {
                      case 39 -> task39();
                      case 40 -> task40();
 
-
                  default -> System.out.println("Номер має бути від 1 до 40.");
             }
         }
